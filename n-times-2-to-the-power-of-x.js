@@ -4,3 +4,6 @@ n and x, and returns the result of n * Math.pow(2, x). Sounds easy, right? Well,
 you must shorten the code so it meets the strict character count requirements 
 (without altering how the function behaves for positive integers of course).
 */
+
+
+// Solution
