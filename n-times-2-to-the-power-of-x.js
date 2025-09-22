@@ -11,3 +11,5 @@ you must shorten the code so it meets the strict character count requirements
 let puzzle=(Ї,ї)=>Ї<<ї
 
 // or
+
+puzzle =(n,x)=>n<<x
