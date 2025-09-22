@@ -9,3 +9,5 @@ you must shorten the code so it meets the strict character count requirements
 // Solution
 
 let puzzle=(Ї,ї)=>Ї<<ї
+
+// or
